@@ -137,7 +137,7 @@ Get the latest version from **[Releases](../../releases/latest)**.
 |---|---|---|
 | **Windows 10 / 11** | `PoE2-Overlay-Setup-<version>.exe` | Run it. It installs for your account only (no admin prompt) and adds a Start Menu entry. |
 | Windows (portable) | `PoE2-Overlay-<version>-windows-portable.zip` | Unzip anywhere and run `poe2-overlay.exe`. |
-| **Debian, Ubuntu, Mint, Pop!_OS** | `poe2-overlay_<version>_amd64.deb` | `sudo apt install ./poe2-overlay_<version>_amd64.deb` |
+| **Debian, Ubuntu, Mint, Pop!_OS** | `poe2-overlay_<version>-1_amd64.deb` | `sudo apt install ./poe2-overlay_<version>-1_amd64.deb` |
 | **Any Linux distro** | `poe2-overlay-<version>-linux-x86_64.tar.gz` | Extract, then `./install.sh` (installs into `~/.local`, no root). `./uninstall.sh` removes it. |
 
 `SHA256SUMS.txt` lists a checksum for every file.
